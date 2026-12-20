@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "linial-lab"
+version = "0.1.0"
+description = "Exact small-scale simulation of Linial's conjectures on path partitions and colourings of digraphs (arXiv:2612.28170)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["linial_lab"]
